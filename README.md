@@ -1,12 +1,12 @@
-<h2 align="center">Ernesto Roldán</h2>
+<h2 align="center">Hugo Ernesto Roldán Ruiz</h2>
 <p align="center">
-  <b>Business Intelligence & Analytics</b><br>
-  Inteligencia económica aplicada a pricing y rentabilidad
+  <b>Economista y Consultor · Data Analytics & BI</b><br>
+  Rentabilidad y pricing para pymes de retail, food service y farma
 </p>
 
 <p align="center">
-  <a href="https://ernestoroldan.com"><img src="https://img.shields.io/badge/ernestoroldan.com-4A6785?style=for-the-badge" alt="Web"></a>
-  <a href="https://www.linkedin.com/in/hugo-ernesto-roldan"><img src="https://img.shields.io/badge/LinkedIn-4A6785?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.ernestoroldan.com/"><img src="https://img.shields.io/badge/ernestoroldan.com-4A6785?style=for-the-badge" alt="Web"></a>
+  <a href="https://www.linkedin.com/in/hugo-ernesto-roldan-ruiz/"><img src="https://img.shields.io/badge/LinkedIn-4A6785?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:contacto@ernestoroldan.com"><img src="https://img.shields.io/badge/Contacto-C4533A?style=for-the-badge" alt="Contacto"></a>
 </p>
 
